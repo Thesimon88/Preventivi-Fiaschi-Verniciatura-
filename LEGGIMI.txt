@@ -1,0 +1,29 @@
+FIASCHI PREVENTIVI — PACCHETTO PWA
+
+CONTENUTO
+- index.html: applicazione
+- manifest.json: impostazioni installazione
+- sw.js: cache offline dopo il primo caricamento
+- icons/: icone con il logo aziendale
+
+FUNZIONI
+- Preventivi con voci €/mq, €/pezzo, a corpo e €/ora
+- Listino prezzi richiamabile nelle righe
+- Clienti, archivio, duplicazione, IVA e acconto
+- PDF tramite stampa del browser
+- Backup JSON manuale
+- Dati conservati localmente nel browser
+
+INSTALLAZIONE SU IPHONE
+1. Pubblica l'intera cartella su un hosting HTTPS (non basta aprire index.html come file).
+2. Apri l'indirizzo HTTPS in Safari su iPhone.
+3. Tocca Condividi > Aggiungi alla schermata Home.
+4. Avvia l'app dalla nuova icona.
+
+NOTA DATI
+I preventivi e i clienti sono salvati in localStorage sul dispositivo/browser. Non sono sincronizzati con iCloud né con altri dispositivi. Esporta periodicamente un backup da Impostazioni. Evita di cancellare i dati di Safari per il sito.
+
+PDF
+Apri un preventivo e usa “Genera PDF / Stampa”; nella finestra di stampa scegli “Salva come PDF” o la condivisione PDF disponibile sul dispositivo.
+
+Questa è una versione prototipale: prima dell'uso amministrativo effettivo, verifica intestazione, dati fiscali, aliquote IVA e condizioni contrattuali.
